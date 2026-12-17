@@ -1,0 +1,68 @@
+EviTA – súčasti tretích strán / Third-party components
+======================================================
+
+EviTA je licencovaná podľa Apache License 2.0 (súbor LICENSE). Nasledujúce súčasti
+majú vlastné licencie; ich autorské práva zostávajú ich autorom.
+EviTA is licensed under the Apache License 2.0 (file LICENSE). The components below
+are distributed under their own licenses and remain the property of their authors.
+
+Súčasti zabudované do programu / Components included in the program
+--------------------------------------------------------------------
+zxing-cpp 3.1.1 (čítanie čiarových a QR kódov)      Apache-2.0
+  https://github.com/zxing-cpp/zxing-cpp – licencia: LICENSE-zxing-cpp.txt
+whisper.cpp 1.9.5 a ggml (prepis diktovania)         MIT
+  https://github.com/ggml-org/whisper.cpp – licencia: LICENSE-whisper.cpp.txt
+Fluent UI System Icons (tvary ikon kategórií)        MIT, Copyright (c) 2020 Microsoft Corporation
+  https://github.com/microsoft/fluentui-system-icons – licencia: LICENSE-fluentui-system-icons.txt
+Slovenské meniny (údaje kalendára mien)              MIT, Copyright (c) 2021 Peter Knezek
+  licencia: meniny_sk_LICENSE.txt
+
+Knižnice .NET (NuGet) / .NET libraries (NuGet)
+---------------------------------------------
+.NET 10 runtime a WPF                                MIT, Copyright (c) .NET Foundation and Contributors
+Microsoft.EntityFrameworkCore.Sqlite, Microsoft.Data.Sqlite
+                                                     MIT, Copyright (c) .NET Foundation and Contributors
+SQLitePCLRaw (e_sqlite3)                             Apache-2.0, Copyright Eric Sink
+SQLite                                               Public domain
+CommunityToolkit.Mvvm                                MIT, Copyright (c) .NET Foundation and Contributors
+System.Security.Cryptography.ProtectedData          MIT, Copyright (c) .NET Foundation and Contributors
+ClosedXML, ClosedXML.Parser                          MIT, Copyright (c) ClosedXML contributors
+DocumentFormat.OpenXml                               MIT, Copyright (c) Microsoft Corporation
+ExcelNumberFormat                                    MIT, Copyright (c) andersnm
+RBush                                                MIT, Copyright (c) viceroypenguin
+SixLabors.Fonts 1.0                                  Apache-2.0, Copyright (c) Six Labors
+PDFsharp a MigraDoc 6.1                              MIT, Copyright (c) empira Software GmbH
+SharpZipLib                                          MIT, Copyright (c) ICSharpCode
+
+Plné znenie licencie MIT / Full text of the MIT License
+------------------------------------------------------
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Plné znenie licencie Apache 2.0 je v súbore LICENSE.
+The full text of the Apache License 2.0 is in the file LICENSE.
+
+Údaje sťahované počas behu programu / Data downloaded while the program runs
+-------------------------------------------------------------------------
+Tieto údaje nie sú súčasťou programu; sťahujú sa až na pokyn používateľa a platia
+pre ne podmienky ich zdrojov:
+- Výročia dňa: Wikipédia – texty pod licenciou CC BY-SA 4.0 (https://wikipedia.org)
+- Počasie: Open-Meteo.com – údaje pod licenciou CC BY 4.0
+- Kurzy mien: Európska centrálna banka (referenčné výmenné kurzy)
+- Údaje o výrobkoch podľa EAN: Open Icecat, UPCitemdb – podľa podmienok týchto služieb
+- Modely na prepis reči: Whisper (OpenAI, MIT) v prevedení ggml z huggingface.co/ggerganov/whisper.cpp

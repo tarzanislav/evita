@@ -42,6 +42,15 @@
     <None Include="Assets\LICENSE-fluentui-system-icons.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
   </ItemGroup>
 
+  <ItemGroup>
+    <!-- licencia programu (Apache-2.0) a licencie súčastí tretích strán – priložené k programu -->
+    <None Include="..\..\LICENSE" Link="LICENSE.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="..\..\NOTICE" Link="NOTICE.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="..\..\THIRD-PARTY-NOTICES.txt" Link="THIRD-PARTY-NOTICES.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Update="ZXingCpp\LICENSE-zxing-cpp.txt" Link="LICENSE-zxing-cpp.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="..\Kalendarium.Core\Data\meniny_sk_LICENSE.txt" Link="meniny_sk_LICENSE.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+
   <ItemGroup Condition="Exists('Native\ZXing.dll')">
     <!-- čítačka kódov zxing-cpp: zostavuje ju GitHub Actions zo zdrojového kódu overenej verzie -->
     <None Include="Native\ZXing.dll" Link="ZXing.dll" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />

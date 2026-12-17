@@ -271,3 +271,19 @@ src/Evita.App/
 installer/      skript inštalátora
 nastroje/       pomocné skripty (kontrola prekladov)
 ```
+
+## Licencia
+
+EviTA je otvorený softvér pod licenciou **[Apache License 2.0](LICENSE)** – Copyright 2026 tarzanislav.
+
+- Program môže ktokoľvek zadarmo používať (aj v škole či firme), upravovať a šíriť ďalej, aj v upravenej podobe.
+- Pri šírení treba priložiť súbory [LICENSE](LICENSE) a [NOTICE](NOTICE), zachovať údaje o autorstve a pri upravených
+  súboroch uviesť, že boli zmenené.
+- Licencia dáva aj povolenie na prípadné patenty prispievateľov; kto by kvôli programu začal patentový spor, toto
+  povolenie stráca.
+- Názov a logo EviTA licencia nepreberá – upravenú verziu nemožno vydávať za pôvodný program.
+- Program sa poskytuje „tak, ako je“, bez záruky.
+
+Súčasti tretích strán (zxing-cpp, whisper.cpp, PDFsharp, ClosedXML, ikony Fluent UI a ďalšie) majú vlastné licencie
+Apache-2.0 alebo MIT, ktoré sú s Apache-2.0 zlučiteľné – zoznam je v [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
+Všetky tieto súbory sa inštalujú spolu s programom.

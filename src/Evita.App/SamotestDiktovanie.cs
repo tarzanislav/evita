@@ -74,8 +74,9 @@ internal static partial class Samotest
             var text = model.Text;
             Krok($"diktovanie bez internetu ({zvuk.Length / 16000.0:0.0} s zvuku, {cas.Elapsed.TotalSeconds:0} s): „{text}“ – {okno.Editor.StavDiktovaniaText}");
             var slova = Sk.BezDiakritiky(text);
-            var najdene = new[] { "notebook", "ucebn", "klavesnic", "tlaciare", "kabinet", "vymenit" }.Count(slova.Contains);
-            Over(najdene >= 3, $"diktovanie bez internetu: slovenský text rozpoznaný ({najdene} zo 6 kľúčových slov)");
+            // základy slov – syntetický hlas v CI (piper) sa medzi verziami mení, prepis sa líši v koncovkách
+            var najdene = new[] { "note", "ucebn", "klave", "tlaci", "kabin", "menit" }.Count(slova.Contains);
+            Over(najdene >= 4, $"diktovanie bez internetu: slovenský text rozpoznaný ({najdene} zo 6 kľúčových slov)");
             Snimka(okno, "okno_poznamka_prepis");
         }
         finally
